@@ -1,5 +1,118 @@
 const animeList = [
 
+                 {
+        "title": "รักต้องห้ามใต้ชายคา",
+        "img": "https://series-love.com/api/img/bdcf319d6dc8a5ace515.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Forbidden-Love-Under-One-Roof.html",
+        "updated": "2026-11-30T05:59:03.862Z"
+    },
+
+     {
+        "title": "เส้นรัก ตบสนั่น",
+        "img": "https://series-love.com/api/img/10274bd2ee2e3d29f50a.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Noodles-of-Love-and-Sweet-Revenge.html",
+        "updated": "2026-11-30T05:57:03.862Z"
+    },
+
+     {
+        "title": "พ่อค้าเซเว่นตัวตึง",
+        "img": "https://series-love.com/api/img/bf9cbdb04e0a1a79fb9a.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Tough-Convenience-Store-Owner.html",
+        "updated": "2026-11-30T05:56:03.862Z"
+    },
+
+     {
+        "title": "รหัสลับ ห้านางฟ้า",
+        "img": "https://series-love.com/api/img/2d01cecbf2f3e2b01ecd.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Secret-Code-of-Five-Angels.html",
+        "updated": "2026-11-30T05:55:03.862Z"
+    },
+
+     {
+        "title": "เกิดใหม่กับเพื่อนซี้ ขอเลือกคู่หมั้นเศรษฐี ซับไทย",
+        "img": "https://series-love.com/api/img/b058043b794759564f8f.jpg",
+        "type": "ซับไทย",
+        "link": "https://series-bk.github.io/Reborn-with-My-Bestie-We-Pick-Rich-Fiances.html",
+        "updated": "2026-11-29T19:32:33.862Z"
+    },
+
+     {
+        "title": "ฮูหยินจอมพล หนีกลับศตวรรษ 21 พากย์ไทย",
+        "img": "https://series-love.com/api/img/768a05a31e66a50436cb.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Marshals-Wife-Flees-to-the-21st-Century.html",
+        "updated": "2026-11-29T18:32:33.862Z"
+    },
+
+     {
+        "title": "หลอกรัก หนุ่มออนไลน์ ซับไทย",
+        "img": "https://series-love.com/api/img/8e11843bb398763b1965.jpg",
+        "type": "ซับไทย",
+        "link": "https://series-bk.github.io/Catfishing-My-Online-Crush.html",
+        "updated": "2026-11-29T17:32:33.862Z"
+    },
+
+     {
+        "title": "ถูกบังคับให้เป็น เฮเลนแห่งทรอย พากย์ไทย",
+        "img": "https://series-love.com/api/img/2559a0e49e66b2a52659.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Forced-to-Be-Helen-of-Troy.html",
+        "updated": "2026-11-29T16:32:33.862Z"
+    },
+
+     {
+        "title": "พ่อครัวคนนี้คือยอดนายพล พากย์ไทย",
+        "img": "https://series-love.com/api/img/364abaf51a0cf6a16eff.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/This-Chef-Is-a-Great-General.html",
+        "updated": "2026-11-29T15:32:33.862Z"
+    },
+
+     {
+        "title": "รักมั่นชั่วนิรันดร์ พากย์ไทย",
+        "img": "https://series-love.com/api/img/7b96f4dc9edb4c1787ac.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Eternal-Devotion-Dub.html",
+        "updated": "2026-11-29T14:32:33.862Z"
+    },
+
+     {
+        "title": "มื้อเดียวเสีย 60 ล้าน พากย์ Ai",
+        "img": "https://series-love.com/api/img/77d0b850f4bef2aabdef.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/One-Dinner-Cost-Sixty-Million.html",
+        "updated": "2026-11-29T13:32:33.862Z"
+    },
+
+     {
+        "title": "รับมีดแทนน้องสาว ฉันกลับถูกตัดออกจากตระกูล พากย์ไทย",
+        "img": "https://series-love.com/api/img/a15386cc76fb01c6808d.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Took-the-Knife-for-My-Sister-Then-Got-Disowned.html",
+        "updated": "2026-11-28T18:02:33.862Z"
+    },
+
+     {
+        "title": "เศรษฐีแห่งท้องทะเล พากย์ไทย",
+        "img": "https://series-love.com/api/img/3d1a43f8ab007c9496c1.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Ocean-Tycoon.html",
+        "updated": "2026-11-28T18:02:33.862Z"
+    },
+
+     {
+        "title": "ซูเปอร์มาร์เก็ต วันสิ้นโลกกับราชาซอมบี้ พากย์ไทย",
+        "img": "https://series-love.com/api/img/a83ca3978f0b85313dcd.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Apocalypse-Supermarket-and-the-Zombie-King.html",
+        "updated": "2026-11-28T18:02:33.862Z"
+    },
+
+
             {
         "title": "ได้เป็นคุณแม่ แฟนเก่าถึงกับคลั่ง ซับไทย",
         "img": "https://series-love.com/api/img/19f105492d6408aa098a.webp",
