@@ -1,5 +1,86 @@
 const animeList = [
 
+       {
+        "title": "สามีมหาเศรษฐี ผู้ไร้วาจา พากย์ไทย",
+        "img": "https://series-love.com/api/img/540fae4b06f454340808.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/My-Silent-Billionaire-Husband.html",
+        "updated": "2026-12-01T06:34:24.089Z"
+    },
+
+     {
+        "title": "คนรักของเจ้าพ่อมาเฟีย พากย์ไทย",
+        "img": "https://series-love.com/api/img/ee2c43bd67bf638f68ae.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Mafia-Godfathers-Lover-Dub.html",
+        "updated": "2026-12-01T06:34:24.089Z"
+    },
+
+     {
+        "title": "ลูกมังกรคู่ วุ่นวายแม่พ่อ พากย์ไทย",
+        "img": "https://series-love.com/api/img/b667872ca57f8cb51111.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Double-Dragon-Trouble-for-Mommy-and-Daddy.html",
+        "updated": "2026-12-01T04:34:24.089Z"
+    },
+
+     {
+        "title": "หมดเวลาสามีแสนดี พากย์ไทย",
+        "img": "https://series-love.com/api/img/c850878a4b119840692d.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/No-More-Mr-Nice-Husband.html",
+        "updated": "2026-11-30T17:34:24.089Z"
+    },
+
+     {
+        "title": "เสียงเพรียกแห่งมังกร พากย์ไทย",
+        "img": "https://series-love.com/api/img/7912498e6f3e8e299f18.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Call-of-the-Dragons.html",
+        "updated": "2026-11-30T17:34:24.089Z"
+    },
+
+     {
+        "title": "ผลักเมียท้อง 8 เดือนลงทะเล พากย์ไทย",
+        "img": "https://series-love.com/api/img/8a26431322f7bc4a7d85.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/He-Pushed-His-Pregnant-Wife-into-the-Sea.html",
+        "updated": "2026-11-30T17:34:24.089Z"
+    },
+
+     {
+        "title": "เจ้าสาวมนุษย์ของกษัตริย์ต่างดาว พากย์ไทย",
+        "img": "https://series-love.com/api/img/d8bc5468d4e3139344d0.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Alien-Kings-Human-Bride.html",
+        "updated": "2026-11-30T16:34:24.089Z"
+    },
+
+     {
+        "title": "อย่ามารักในวันที่สาย พากย์ไทย",
+        "img": "https://series-love.com/api/img/0b369f4edc27cec7e1d1.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Dont-Love-Me-When-Its-Too-Late.html",
+        "updated": "2026-11-30T16:34:24.089Z"
+    },
+
+     {
+        "title": "สี่สามีคลั่งรัก อยากมีลูกกับฉัน ซับไทย",
+        "img": "https://series-love.com/api/img/e16a93d909149f372dc3.jpg",
+        "type": "ซับไทย",
+        "link": "https://series-bk.github.io/Four-Lovesick-Husbands-Want-a-Baby-with-Me.html",
+        "updated": "2026-11-30T11:34:24.089Z"
+    },
+
+     {
+        "title": "ด้านลับของซีอีโอสาว พากย์ไทย",
+        "img": "https://series-love.com/api/img/3536a5d211c5ec78875b.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Female-CEOs-Secret-Side.html",
+        "updated": "2026-11-29T23:04:24.089Z"
+    },
+
+
                  {
         "title": "รักต้องห้ามใต้ชายคา",
         "img": "https://series-love.com/api/img/bdcf319d6dc8a5ace515.png",
