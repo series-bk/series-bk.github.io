@@ -1,5 +1,14 @@
 const animeList = [
 
+            {
+        "title": "ยั่วรักหมอนวด",
+        "img": "https://series-love.com/api/img/6947b0eae60538c242bc.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Seducing-the-Masseur.html",
+        "updated": "2026-12-01T14:27:38.117Z"
+    },
+
+
        {
         "title": "สามีมหาเศรษฐี ผู้ไร้วาจา พากย์ไทย",
         "img": "https://series-love.com/api/img/540fae4b06f454340808.jpg",
