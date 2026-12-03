@@ -1,5 +1,86 @@
 const animeList = [
 
+                 {
+        "title": "ไรเดอร์ส่งรัก ถึงบ้าน",
+        "img": "https://series-love.com/api/img/d00e08b8576faed46e90.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Rider-Delivers-Love-to-Your-Door.html",
+        "updated": "2026-12-03T15:32:52.993Z"
+    },
+
+     {
+        "title": "ม่านลิขิตรัก",
+        "img": "https://series-love.com/api/img/89b79d42ca14a467c96b.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Curtain-of-Destined-Love.html",
+        "updated": "2026-12-03T15:31:52.993Z"
+    },
+
+     {
+        "title": "จากแม่อุ้มบุญสู่เจ้าหญิงแห่งราชวงศ์ พากย์ไทย",
+        "img": "https://series-love.com/api/img/f2a85b7545ec65eec150.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/From-Surrogate-to-Royal-Princess.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "แต่งงานฟ้าแลบกับพ่อของลูก พากย์ไทย",
+        "img": "https://series-love.com/api/img/3149e276c8843f5f6bfa.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Flash-Marriage-to-My-Childs-Father.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "ปาร์ตี้นี้ไม่มีฉัน พากย์ไทย",
+        "img": "https://series-love.com/api/img/6ea36d866dec98af0bed.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/A-Party-Without-Me.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "ขอโทษตอนนี้ก็สายไป พากย์ไทย",
+        "img": "https://series-love.com/api/img/1e60a9537d8d5100b122.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Sorry-Is-Too-Late-Now.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "หมัดลับจับมาเฟีย พากย์ไทย",
+        "img": "https://series-love.com/api/img/ea71ff28d6faed76449c.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Secret-Fists-of-the-Mafia.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "ละลายใจเจ้าสาวจำเป็น พากย์ไทย",
+        "img": "https://series-love.com/api/img/4afca7876de26eb96097.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Melting-the-Stand-In-Brides-Heart.html",
+        "updated": "2026-12-03T14:03:22.993Z"
+    },
+
+     {
+        "title": "ลูกสาวในท้องเตือน พากย์ไทย",
+        "img": "https://series-love.com/api/img/654d7b5aa1702e138503.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Daughter-Who-Warned-from-the-Womb-Dub.html",
+        "updated": "2026-12-02T03:33:22.993Z"
+    },
+
+     {
+        "title": "ผู้กอบกู้ พากย์ Ai",
+        "img": "https://series-love.com/api/img/c0e8b9a4f87b499db8df.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Savior-of-the-Giant-Tribe.html",
+        "updated": "2026-12-02T03:33:22.993Z"
+    },
+
+
             {
         "title": "ยั่วรักหมอนวด",
         "img": "https://series-love.com/api/img/6947b0eae60538c242bc.png",
