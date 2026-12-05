@@ -1,5 +1,78 @@
 const animeList = [
 
+       {
+        "title": "รอบนี้ขอรวยเอง ภาค 5 พากย์ Ai",
+        "img": "https://series-love.com/api/img/303bb99733e478bf3e6c.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/This-Time-I-Get-Rich-Myself-Part-5.html",
+        "updated": "2026-12-05T05:33:26.421Z"
+    },
+
+     {
+        "title": "พ้นคุก สู่หัวหน้าหน่วยอารักขา พากย์ไทย",
+        "img": "https://series-love.com/api/img/d45631e8e6b84343a7e1.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Released-from-Prison-to-Lead-the-Guard-Unit.html",
+        "updated": "2026-12-05T05:24:26.421Z"
+    },
+
+     {
+        "title": "เทพีแม่มดผงาด พากย์ไทย",
+        "img": "https://series-love.com/api/img/0e8efbaf51a6c784a0b2.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Rise-of-the-Witch-Goddess.html",
+        "updated": "2026-12-05T05:21:26.421Z"
+    },
+
+     {
+        "title": "ตกหลุมรักแฟนเก่าน้องสาว พากย์ไทย",
+        "img": "https://series-love.com/api/img/197f781443f9bbcad55d.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Falling-for-My-Sisters-Ex.html",
+        "updated": "2026-12-05T05:15:26.421Z"
+    },
+
+     {
+        "title": "ครอบครัวที่ตัดฉันออกจากชีวิต พากย์ไทย",
+        "img": "https://series-love.com/api/img/0dbb5ea908cb90048a14.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Family-That-Cut-Me-Out.html",
+        "updated": "2026-12-04T16:33:56.421Z"
+    },
+
+     {
+        "title": "เจ้าสาวร่างอวบ ขอลาขาดจากบอสมาเฟีย พากย์ไทย",
+        "img": "https://series-love.com/api/img/bf522adee7ae49eb4243.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Curvy-Bride-Leaves-the-Mafia-Boss.html",
+        "updated": "2026-12-04T06:33:56.421Z"
+    },
+
+     {
+        "title": "พวกเขาเลือกน้องสาว ข้าจึงเลือกจากไป พากย์ไทย",
+        "img": "https://series-love.com/api/img/3d8871d2dfd355ca2b8f.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/They-Chose-My-Sister-So-I-Chose-to-Leave.html",
+        "updated": "2026-12-04T06:33:56.421Z"
+    },
+
+     {
+        "title": "เจ้าความรักในม่านเมฆ พากย์ไทย",
+        "img": "https://series-love.com/api/img/0e0bcc8e15fe078bdca9.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Love-Behind-the-Veil-of-Clouds.html",
+        "updated": "2026-12-03T18:03:56.421Z"
+    },
+
+     {
+        "title": "วิวาห์ราชายักษ์น้ำแข็ง พากย์ไทย",
+        "img": "https://series-love.com/api/img/0103956379781658ab07.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Wedding-the-Frost-Giant-King.html",
+        "updated": "2026-12-03T18:03:56.421Z"
+    },
+
+
                  {
         "title": "ไรเดอร์ส่งรัก ถึงบ้าน",
         "img": "https://series-love.com/api/img/d00e08b8576faed46e90.png",
