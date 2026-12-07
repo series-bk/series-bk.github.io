@@ -1,5 +1,78 @@
 const animeList = [
 
+            {
+        "title": "เวทวิวัฒน์ไร้สิ้นสุด พากย์ Ai",
+        "img": "https://series-love.com/api/img/0ace8529b23f6b53d738.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Endless-Evolution-Magic.html",
+        "updated": "2026-12-07T16:10:18.092Z"
+    },
+
+     {
+        "title": "เดตผิดคน แต่โดนคุณอาขอแต่งงาน พากย์ไทย",
+        "img": "https://series-love.com/api/img/a62315168ed13fefdb50.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Wrong-Date-Right-Uncle.html",
+        "updated": "2026-12-07T15:38:48.092Z"
+    },
+
+     {
+        "title": "เจ้าสาวในม่านควัน พากย์ไทย",
+        "img": "https://series-love.com/api/img/3be025c107f5e16a4100.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Bride-in-the-Smoke.html",
+        "updated": "2026-12-07T14:38:48.092Z"
+    },
+
+     {
+        "title": "กำปั้นลับกลับคืนสังเวียน พากย์ Ai",
+        "img": "https://series-love.com/api/img/7dfe5a25af505107ed11.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Secret-Fist-Returns-to-the-Ring.html",
+        "updated": "2026-12-07T14:38:48.092Z"
+    },
+
+     {
+        "title": "ของขวัญวันนอกใจ คือความตายปลอมๆ พากย์ไทย",
+        "img": "https://series-love.com/api/img/7b9d99bff31799f2a4df.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/My-Anniversary-Gift-Was-a-Fake-Death.html",
+        "updated": "2026-12-06T05:08:48.092Z"
+    },
+
+     {
+        "title": "คืนรักกับหนุ่มปริศนา ซับไทย",
+        "img": "https://series-love.com/api/img/1a92942a81627d1bf721.jpg",
+        "type": "ซับไทย",
+        "link": "https://series-bk.github.io/A-Night-with-the-Mysterious-Stranger.html",
+        "updated": "2026-12-06T05:08:48.092Z"
+    },
+
+     {
+        "title": "แชทหลุดป่วนรักอัลฟ่า ซับไทย",
+        "img": "https://series-love.com/api/img/d16ef2de3948602810bc.jpg",
+        "type": "ซับไทย",
+        "link": "https://series-bk.github.io/Leaked-Chat-Alpha-Love-Chaos.html",
+        "updated": "2026-12-06T05:08:48.092Z"
+    },
+
+     {
+        "title": "ขายบ้านทิ้งทั้งที ชีวิตนี้ขออยู่เพื่อตัวเอง พากย์ไทย",
+        "img": "https://series-love.com/api/img/5d0374f1c6b798598d98.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/I-Sold-the-House-to-Live-for-Myself.html",
+        "updated": "2026-12-06T05:08:48.092Z"
+    },
+
+     {
+        "title": "รักที่มาช้า กับคำลาที่ไร้เสียง พากย์ไทย",
+        "img": "https://series-love.com/api/img/9fd93e8eb96fbd89145a.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Late-Love-and-a-Silent-Goodbye.html",
+        "updated": "2026-12-06T05:08:48.092Z"
+    },
+
+
        {
         "title": "รอบนี้ขอรวยเอง ภาค 5 พากย์ Ai",
         "img": "https://series-love.com/api/img/303bb99733e478bf3e6c.jpg",
