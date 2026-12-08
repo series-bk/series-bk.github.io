@@ -1,5 +1,78 @@
 const animeList = [
 
+                 {
+        "title": "ยอมเป็นเหยื่อให้เธอขย้ำ",
+        "img": "https://series-love.com/api/img/a9e7ca0d685781c37707.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Willing-Prey-for-Her.html",
+        "updated": "2026-12-08T17:47:54.039Z"
+    },
+
+     {
+        "title": "สุดยอดนักฝึกสัตว์อสูรเนโคร พากย์ไทย",
+        "img": "https://series-love.com/api/img/520ef312c777672d7d6b.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Supreme-Necromancer-Beast-Tamer.html",
+        "updated": "2026-12-08T17:08:54.039Z"
+    },
+
+     {
+        "title": "เกิดใหม่พร้อมระบบเทพ พากย์ไทย",
+        "img": "https://series-love.com/api/img/564ace3d90a1f4318720.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Reborn-with-a-God-System-Dub.html",
+        "updated": "2026-12-08T15:18:24.039Z"
+    },
+
+     {
+        "title": "บอดี้การ์ดหมาป่าอมตะ พากย์ Ai",
+        "img": "https://series-love.com/api/img/fc087e328ef4cad5eb74.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Immortal-Wolf-Bodyguard.html",
+        "updated": "2026-12-08T11:18:24.039Z"
+    },
+
+     {
+        "title": "เก็บแวมไพร์มาเป็นสามี พากย์ไทย",
+        "img": "https://series-love.com/api/img/b8182cf4a75b4dce7755.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/I-Took-a-Vampire-Home-as-My-Husband.html",
+        "updated": "2026-12-08T09:18:24.039Z"
+    },
+
+     {
+        "title": "แก๊งนี้ไม่มีฉัน พากย์ไทย",
+        "img": "https://series-love.com/api/img/1ef0aae2589ac109e28e.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Gang-Without-Me.html",
+        "updated": "2026-12-08T09:18:24.039Z"
+    },
+
+     {
+        "title": "นอนนิ่ง ๆ แล้วดูฉันเอาคืน พากย์ไทย",
+        "img": "https://series-love.com/api/img/ecb35e2fd8d4fbe0ba40.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Lie-Still-and-Watch-Me-Get-Even.html",
+        "updated": "2026-12-07T18:18:24.039Z"
+    },
+
+     {
+        "title": "ลูกสาวลับๆ เลือกเขาก่อนใคร พากย์ไทย",
+        "img": "https://series-love.com/api/img/29dbadddb2811bca9858.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/My-Secret-Daughter-Chose-Him-First.html",
+        "updated": "2026-12-07T05:48:24.039Z"
+    },
+
+     {
+        "title": "แต่งกับขอทาน ได้ราชินี พากย์ไทย",
+        "img": "https://series-love.com/api/img/7594d7e627ccf7ee89d3.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Married-a-Beggar-Got-a-Queen.html",
+        "updated": "2026-12-07T05:48:24.039Z"
+    },
+
+
             {
         "title": "เวทวิวัฒน์ไร้สิ้นสุด พากย์ Ai",
         "img": "https://series-love.com/api/img/0ace8529b23f6b53d738.jpg",
