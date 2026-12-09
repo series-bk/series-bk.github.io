@@ -1,5 +1,102 @@
 const animeList = [
 
+       {
+        "title": "พีชสุกฉ่ำยั่วรัก",
+        "img": "https://series-love.com/api/img/87b7bf6c4d82e3bb1d11.png",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Ripe-Peach-Temptation.html",
+        "updated": "2026-12-09T19:42:25.073Z"
+    },
+
+     {
+        "title": "เขาให้เถ้า ฉันปลุกมังกร พากย์ไทย",
+        "img": "https://series-love.com/api/img/0e9f3e27c6fd8044121d.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/He-Gave-Me-Ashes-I-Awakened-a-Dragon.html",
+        "updated": "2026-12-09T19:05:25.073Z"
+    },
+
+     {
+        "title": "งานแต่งของฉันคือเกมของเขา จนฉันเปลี่ยนกฎของเกม พากย์ไทย",
+        "img": "https://series-love.com/api/img/214952b1e08a6c94d4c4.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/My-Wedding-Was-His-Game-So-I-Changed-the-Rules.html",
+        "updated": "2026-12-09T18:59:25.073Z"
+    },
+
+     {
+        "title": "เมื่อเธอมา ฉันจะไป พากย์ไทย",
+        "img": "https://series-love.com/api/img/f89ca5bfef68bee650ad.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/When-She-Comes-I-Go.html",
+        "updated": "2026-12-09T18:53:25.073Z"
+    },
+
+     {
+        "title": "แตะลูกตัวร้าย ได้เจอหมัดแม่ พากย์ไทย",
+        "img": "https://series-love.com/api/img/016f8f25dd183eee8fdb.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Touch-the-Villain-Kid-Meet-Moms-Fist.html",
+        "updated": "2026-12-09T18:46:25.073Z"
+    },
+
+     {
+        "title": "ของเล่นชิ้นนี้ สยบสี่อสูรได้อยู่หมัด พากย์ไทย",
+        "img": "https://series-love.com/api/img/93e2868fc318e80d4cba.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/This-Toy-Tames-Four-Beasts.html",
+        "updated": "2026-12-09T18:12:55.073Z"
+    },
+
+     {
+        "title": "สัตว์เทพหนุ่มรุมตีตรา พากย์ไทย",
+        "img": "https://series-love.com/api/img/b8dc99b3d833bebd85d6.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Marked-by-the-Divine-Beast-Heirs.html",
+        "updated": "2026-12-09T18:12:55.073Z"
+    },
+
+     {
+        "title": "ร่างจริงไคจู พากย์ Ai",
+        "img": "https://series-love.com/api/img/d718756f4c566e9f2382.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/True-Form-Kaiju.html",
+        "updated": "2026-12-09T18:12:55.073Z"
+    },
+
+     {
+        "title": "ติวรักฉบับนักฮอกกี้ พากย์ Ai",
+        "img": "https://series-love.com/api/img/4b2996a39a6b831a6f25.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Love-Lessons-from-a-Hockey-Player.html",
+        "updated": "2026-12-09T18:12:55.073Z"
+    },
+
+     {
+        "title": "กักตุนล้างแค้น พากย์ Ai",
+        "img": "https://series-love.com/api/img/693601dd41caba99b761.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Hoarding-for-Revenge.html",
+        "updated": "2026-12-09T18:12:55.073Z"
+    },
+
+     {
+        "title": "แผนยั่วรักคู่แข่ง พากย์ Ai",
+        "img": "https://series-love.com/api/img/677d0aa53fc3e95420de.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Seducing-My-Rival.html",
+        "updated": "2026-12-09T17:12:55.073Z"
+    },
+
+     {
+        "title": "เจ้าหนูจอมยุทธ์ ผงาดฟ้า พากย์ไทย",
+        "img": "https://series-love.com/api/img/2271122c2e8341f47986.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Little-Martial-Hero-Rises.html",
+        "updated": "2026-12-09T17:12:55.073Z"
+    },
+
+
                  {
         "title": "ยอมเป็นเหยื่อให้เธอขย้ำ",
         "img": "https://series-love.com/api/img/a9e7ca0d685781c37707.png",
