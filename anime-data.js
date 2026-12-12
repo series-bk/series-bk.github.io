@@ -1,5 +1,62 @@
 const animeList = [
 
+            {
+        "title": "เขาต้องการนายหญิง ฉันต้องการสามี พากย์ไทย",
+        "img": "https://series-love.com/api/img/c93d6d70c507cfebcf45.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/He-Wants-a-Donna-I-Want-a-Husband.html",
+        "updated": "2026-12-12T14:24:17.208Z"
+    },
+
+     {
+        "title": "เทพสงครามผู้ถูกทอดทิ้ง พากย์ไทย",
+        "img": "https://series-love.com/api/img/5af1325dff88af08f08e.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/The-Abandoned-God-of-War.html",
+        "updated": "2026-12-12T14:15:17.208Z"
+    },
+
+     {
+        "title": "เมื่อกัปตันหนุ่มเย็นชาตกหลุมรักยัยเนิร์ด พากย์ไทย",
+        "img": "https://series-love.com/api/img/4fbaf54bbfbd0e54f812.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/When-the-Cold-Captain-Falls-for-the-Nerd.html",
+        "updated": "2026-12-12T09:41:47.208Z"
+    },
+
+     {
+        "title": "โรงแรมนรก พนักงานสุดฮอต พากย์ไทย",
+        "img": "https://series-love.com/api/img/d95a2abc59216425db11.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Hell-Hotel-Hot-Staff.html",
+        "updated": "2026-12-12T09:41:47.208Z"
+    },
+
+     {
+        "title": "แฟนเก่าผมเป็นซีอีโอ พากย์ไทย",
+        "img": "https://series-love.com/api/img/e85fe073358195cef894.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/My-Ex-Is-the-CEO.html",
+        "updated": "2026-12-11T03:11:47.208Z"
+    },
+
+     {
+        "title": "หลอกรัก หนุ่มออนไลน์ พากย์ไทย",
+        "img": "https://series-love.com/api/img/42257d096ca9116287f2.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Catfishing-My-Online-Crush-Dub.html",
+        "updated": "2026-12-11T03:11:47.208Z"
+    },
+
+     {
+        "title": "วิวาห์วุ่นรักกับห้าหนุ่มมาเฟีย พากย์ไทย",
+        "img": "https://series-love.com/api/img/4850e13e9fb0fb9d865a.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://series-bk.github.io/Wedding-Chaos-with-Five-Mafia-Brothers.html",
+        "updated": "2026-12-10T03:11:47.208Z"
+    },
+
+
        {
         "title": "พีชสุกฉ่ำยั่วรัก",
         "img": "https://series-love.com/api/img/87b7bf6c4d82e3bb1d11.png",
